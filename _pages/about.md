@@ -24,6 +24,8 @@ Mes recherches actuelles cherchent à dépasser la mesure de ces effets pour en 
 
 Sur le plan méthodologique, je mobilise la géomatique, l'analyse spatiale et la modélisation statistique (modèles multiniveaux, régressions à coefficients variant dans l'espace, approches bayésiennes), articulés à la simulation. J'applique ces questionnements à différents enjeux liant environnement et société, en biogéographie, en géographie de la santé ou en géographie des transports.
 
+Pour approfondir ces méthodes, je propose un [site pédagogique consacré à la statistique et à l’analyse spatiale avec R](https://tfeuillet.gitpages.huma-num.fr/analyse_spatiale/).
+
 ***English version***
 
 *My research focuses on the characterization of spatial patterns and on the identification of the processes that generate them. Contextual effects are central to this line of inquiry: the aim is to understand how the environment in which individuals, species or geographic objects are situated contributes to the formation of these patterns, across scales.*

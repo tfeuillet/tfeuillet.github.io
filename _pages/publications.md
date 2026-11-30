@@ -32,7 +32,7 @@ nav_order: 1
 
 - Bulteau J., **Feuillet T.**, Adelé S., *in revision*. Post-COVID modal shift in Paris area: acceleration of ecological transition or a return to square one? ***Journal of urban mobility***.
 
-- Laso-Jadart R., Gay E., **Feuillet T.**, Pisanu B., Petit S., Bed'hom B., Lalis A., Mona S., *in revision*.	Urban population genetics of Rattus norvegicus in Paris. ***Heredity***.
+- Laso-Jadart R., Gay E., **Feuillet T.**, Pisanu B., Petit S., Bed'hom B., Lalis A., Mona S., *Accepted*.	Urban population genetics of Rattus norvegicus in Paris. ***Heredity***.
 
 ##### 2026 ####
 

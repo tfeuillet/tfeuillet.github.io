@@ -45,7 +45,7 @@ Ces cartes interactives prolongent mes travaux d'analyse spatiale vers un public
 
 ### Citer ces outils
 
-Feuillet T. (2026). *Les injustices territoriales en France*. Carte interactive. Université de Caen Normandie, UMR CNRS IDEES. <https://tfeuillet.github.io/france_injustices/>
+Feuillet T. (2026). *Les injustices territoriales en France*. Carte interactive. Université de Caen Normandie, UMR CNRS IDEES. <https://tfeuillet.github.io/france_injustices/>. https://doi.org/10.5281/zenodo.24691521
 
 Feuillet T. (2026). *Redessiner les régions françaises*. Carte interactive. Université de Caen Normandie, UMR CNRS IDEES. <https://tfeuillet.github.io/france_regions/>
 
